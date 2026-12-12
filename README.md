@@ -9,16 +9,16 @@
 > Find all the required links & assignment guidelines from here [Required links](./dmi_cohort3_resources.md)
 
 ---
-
 ## About Me
 
 | | |
 |---|---|
 | **Name** | Ogunrotimi Taiwo Peter |
-| **LinkedIn** | [your-linkedin-handle](https://www.linkedin.com/in/your-linkedin-handle/) |
+| **LinkedIn** | [taiwo-ogunrotimi](https://www.linkedin.com/in/taiwo-ogunrotimi-98326b302) |
 | **Location** | Nigeria |
 | **Background** | Cloud DevSecOps Engineer |
 | **Goal** | Grow into a DevSecOps engineer / solutions architect building secure, automated cloud infrastructure |
+
 ---
 
 ## About the Program
