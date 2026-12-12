@@ -14,12 +14,11 @@
 
 | | |
 |---|---|
-| **Name** | Pravin Mishra |
-| **LinkedIn** | [pravin-mishra-aws-trainer](https://www.linkedin.com/in/pravin-mishra-aws-trainer/) |
-| **Location** | Helsinki, Finland |
-| **Background** | Cloud, DevOps & AI Consultant |
-| **Goal** | Train 10,000+ DevOps professionals |
-
+| **Name** | Ogunrotimi Taiwo Peter |
+| **LinkedIn** | [your-linkedin-handle](https://www.linkedin.com/in/your-linkedin-handle/) |
+| **Location** | Nigeria |
+| **Background** | Cloud DevSecOps Engineer |
+| **Goal** | Grow into a DevSecOps engineer / solutions architect building secure, automated cloud infrastructure |
 ---
 
 ## About the Program
