@@ -21,20 +21,21 @@ Take a screenshot of your interaction showing:
 * Your detailed prompt (with clear expectations)
 * ChatGPT's simplified response with an example
 
+Prompt to paste into ChatGPT:
+
+“I’m new to networking, so please explain what a protocol is in simple, beginner-friendly language. What does a networking protocol help devices do? Use one easy real-life example, such as people agreeing on rules for a conversation or sending a letter, and connect that example back to how devices communicate. Explain any new terms briefly, keep the explanation clear, and finish with a short summary I can remember.”
+
 ## Screenshot
 
-Save your screenshot in the `screenshots` folder and update the file name below.
+Save your screenshot in the `screenshots` folder.
 
-![Task 1 Screenshot](screenshots/task-1-chatgpt.png)
-
-
-Replace `task-1-chatgpt.png` with your actual screenshot file name.
+![Task 1 ChatGPT prompt and response](screenshots/chatgpt.png)
 
 ---
 
 ## What I Learned (2–3 lines)
 
-Add your answer here...
+I learned that a protocol is a set of rules that helps devices communicate. It is like following shared steps when sending and receiving a letter.
 
 ---
 
@@ -59,7 +60,9 @@ Write a short explanation (**100–150 words**) that includes:
 
 ## Answer
 
-Add your answer here...
+When someone in the USA opens EpicReads, their device first uses DNS to find the website’s IP address. That address identifies the server in Finland, so network equipment knows where to send the data. The request and the website’s response travel across many connected networks. With packet switching, the data is split into small packets that can take different routes and are put back in order at the destination. TCP/IP is the set of networking rules that helps address, route, deliver, and reassemble those packets reliably. The browser sends an HTTP request to ask for the page, and the server sends back the content. If EpicReads uses HTTPS, the connection is encrypted, which helps protect information such as login details while it travels between the user and the server.
+
+(Word count: 130)
 
 ---
 
@@ -91,10 +94,11 @@ EpicReads bookstore has two application versions:
 
 Save your diagram image in the `screenshots` folder and update the file name below.
 
-![Application Architecture Diagram](screenshots/task-3-diagram.png)
+Two-tier layout: place **Frontend** on the left and **Database** on the right. Draw a two-way arrow between them labeled “requests / data” going from Frontend to Database and “results” returning to Frontend.
 
+Three-tier layout: place **Frontend**, **Backend**, and **Database** from left to right. Draw a two-way arrow between Frontend and Backend labeled “HTTP/HTTPS requests” toward Backend and “pages/data” back to Frontend. Draw another two-way arrow between Backend and Database labeled “queries” toward Database and “results” back to Backend.
 
-Replace `task-3-diagram.png` with your actual diagram file name.
+![Two-tier and three-tier architecture diagrams](screenshots/draw.io.png)
 
 ---
 
@@ -102,18 +106,18 @@ Replace `task-3-diagram.png` with your actual diagram file name.
 
 ### Frontend
 
-* Add your answer here...
-* Add your answer here...
+* React
+* Angular
 
 ### Backend
 
-* Add your answer here...
-* Add your answer here...
+* Node.js (Express)
+* Django
 
 ### Database
 
-* Add your answer here...
-* Add your answer here...
+* PostgreSQL
+* MySQL
 
 ---
 
@@ -142,7 +146,9 @@ In **50–100 words**, explain in your own words:
 
 ## Answer
 
-Add your answer here...
+DNS, or the Domain Name System, works like an internet address book: it helps a browser find the server for a name such as epicreads.com. An A record is the right choice because it connects that domain name to an IPv4 address, here 52.172.142.222. The browser can then reach the server using the domain. Port 3000 is not handled by DNS; it is part of the connection address and tells the computer which service on the server to contact.
+
+(Word count: 80)
 
 ---
 
@@ -178,10 +184,9 @@ ls
 
 Save your screenshot in the `screenshots` folder and update the file name below.
 
-![VS Code Setup Screenshot](screenshots/task-5-vscode.png)
+Commands I ran: `whoami`, `pwd`, `ls`.
 
-
-Replace `task-5-vscode.png` with your actual screenshot file name.
+![Task 5 VS Code setup](screenshots/vscode.png)
 
 ---
 
@@ -237,8 +242,10 @@ Replace `YOUR-GITHUB-USERNAME` with your GitHub username — that link is your p
 Paste your LinkedIn post URL here:
 
 ```text
-Add your URL here...
+https://www.linkedin.com/posts/taiwo-ogunrotimi-98326b302_im-sharing-my-progress-as-part-of-the-devops-ugcPost-7539055756105654274-zeDm/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAE1H7bMBLWtnpIT3yZSaRExIqSx-V2xcyL8
 ```
+
+![Published LinkedIn post](screenshots/linkedin.png)
 
 ---
 
