@@ -108,7 +108,7 @@ For Taiwo, the journey had never been about knowing every technology. It had alw
 ### Public Article URL
 
 ```text
-Paste your published article URL here...
+https://medium.com/@echo4-4/from-cybersecurity-student-to-senior-cloud-devsecops-engineer-project-88318172f09f?sharedUserId=echo4-4
 ```
 
 ### LinkedIn Post URL
@@ -298,13 +298,13 @@ I will also review my weekly progress every Sunday to identify what I completed,
 **LinkedIn Post URL**
 
 ```text
-Paste your LinkedIn post URL here...
+https://www.linkedin.com/posts/taiwo-ogunrotimi-98326b302_week-1-of-the-devops-micro-internship-has-share-7540871424282914817-t_wI/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAE1H7bMBLWtnpIT3yZSaRExIqSx-V2xcyL8
 ```
 
 **Blog / Medium / Public Article URL**
 
 ```text
-Paste your published article URL here...
+https://medium.com/@echo4-4/week-1-of-the-devops-micro-internship-has-been-a-reminder-that-growth-requires-more-than-just-5f8c44f21a95
 ```
 
 ---
