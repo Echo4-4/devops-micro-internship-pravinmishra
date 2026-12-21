@@ -14,7 +14,11 @@ Write at least **50 words**. Be honest, specific, and use clear professional sen
 
 ### Your Answer
 
-Add your answer here...
+I believe that having a degree, certifications, or knowing how to use popular technologies does not automatically make someone a competent professional. What matters more is the ability to understand problems, experiment, build solutions, and consistently improve.
+
+I believe practical experience and the willingness to learn independently can sometimes take someone further than simply following the traditional academic path. In technology, things change quickly, and nobody knows everything. The people who remain relevant are those who can adapt, learn continuously, and prove their knowledge through actual work.
+
+I also believe that being a beginner should never be an excuse for avoiding difficult challenges. I would rather attempt something, make mistakes, and learn from them than wait until I feel completely ready.
 
 ---
 
@@ -26,31 +30,37 @@ Write three objective truths you discovered through your own actions and results
 
 **Truth**
 
-Add your answer here...
+Practical experience helps me understand technical concepts better than studying theory alone.
 
 **Evidence from My Life**
 
-Add your answer here...
+- Learning AWS became more meaningful when I started creating VPCs, subnets, route tables and EC2 instances using Terraform.
+- Instead of only reading about Docker, I created images and containerised applications using Apache and NGINX.
+- Working on actual projects has helped me understand how different technologies connect in real environments.
 
 ### Truth #2
 
 **Truth**
 
-Add your answer here...
+Consistency and personal discipline are more important than motivation when learning a technical skill.
 
 **Evidence from My Life**
 
-Add your answer here...
+- I've explored several areas of cybersecurity, networking, AWS and infrastructure automation.
+- Completing cybersecurity training and earning certifications required continuous learning and personal effort.
+- I've also realised that motivation alone doesn't guarantee progress, especially when academic work, responsibilities and distractions compete for my attention.
 
 ### Truth #3
 
 **Truth**
 
-Add your answer here...
+I learn better when I challenge myself to build something instead of waiting until I understand everything.
 
 **Evidence from My Life**
 
-Add your answer here...
+- I started working with Terraform before becoming completely comfortable with every AWS concept.
+- I deployed infrastructure and configured services on AWS, learning from errors along the way.
+- I've also explored projects like Orcastrator, which pushed me to think beyond simply following tutorials.
 
 ---
 
@@ -67,7 +77,33 @@ Your article must:
 
 ### My Article
 
-Paste your complete article here...
+Five years ago, Taiwo was a university student with a growing interest in cybersecurity, cloud infrastructure and automation. Today, he had become a Senior Cloud DevSecOps Engineer at a leading technology company, contributing to the design, development and security of modern cloud environments.
+
+His journey was not built overnight. It began with an interest in understanding how systems worked, how infrastructure was deployed and, more importantly, how those systems could be protected from security threats.
+
+While studying Cybersecurity at the Federal University Oye-Ekiti (FUOYE), he gradually developed an interest in cloud security and infrastructure engineering. He started with networking fundamentals, Linux, AWS and Infrastructure as Code, eventually expanding his knowledge into Docker, Kubernetes, CI/CD pipelines and cloud-native security.
+
+Rather than limiting his learning to certifications and online courses, he focused on practical implementation. He worked on projects involving AWS infrastructure provisioning with Terraform, containerisation, automated deployments and security configurations. These experiences helped him understand the relationship between infrastructure, application delivery and security.
+
+One of his notable projects involved developing automated infrastructure workflows that simplified cloud environment provisioning. He also contributed to improving deployment pipelines by integrating security checks, infrastructure validation and automated testing into development workflows.
+
+As his experience grew, he became increasingly involved in designing secure cloud architectures, implementing Infrastructure as Code security practices, managing containerised workloads and improving the reliability of production environments.
+
+His professional growth was also reflected in his public technical portfolio. His GitHub repositories documented practical projects, infrastructure configurations, automation scripts and technical experiments. He consistently shared knowledge, contributed to technical discussions and supported other aspiring cybersecurity and DevOps engineers.
+
+Beyond technical achievements, he developed strong problem-solving, communication and leadership skills. His earlier experience in student leadership and collaborative technical projects helped him understand the importance of teamwork, accountability and effective communication.
+
+Colleagues described him as someone who approached problems with curiosity and preferred understanding the root cause rather than simply applying temporary solutions.
+
+He also became increasingly interested in the architectural side of cloud engineering. This allowed him to contribute beyond implementation by evaluating business requirements, designing scalable infrastructure, considering security trade-offs and recommending suitable technical solutions.
+
+His professional responsibilities eventually extended to guiding engineering teams, reviewing cloud architectures, establishing security standards and helping organisations adopt reliable DevSecOps practices.
+
+Looking back, his biggest achievement was not simply becoming a senior engineer. It was the transformation from someone who was learning how technologies worked into someone capable of designing, securing and managing complex systems.
+
+His journey demonstrated that consistent learning, practical experimentation and a willingness to embrace difficult challenges could create opportunities beyond what initially seemed possible.
+
+For Taiwo, the journey had never been about knowing every technology. It had always been about developing the ability to learn, solve problems and build systems that made a meaningful difference.
 
 ### Public Article URL
 
@@ -116,12 +152,15 @@ You do not need to tell the full story. Focus on the emotions you experienced. I
 ### Your Answer
 
 **Yes / No:**
-
-Add your answer here...
+Yes
 
 **Reflection:**
 
-Add your answer here...
+**Reflection:**
+
+There have been times when I have taken shortcuts instead of putting in the effort required to understand something properly. Sometimes, I have relied too heavily on ready-made solutions or rushed through tasks just to get results. Although shortcuts can save time, they sometimes leave me with gaps in my understanding.
+
+It makes me feel dissatisfied because I know that getting something to work is not the same as understanding how it works. I want to develop the habit of doing things properly, taking responsibility for my learning, and being honest about what I know and what I still need to learn.
 
 ---
 
@@ -129,16 +168,16 @@ Add your answer here...
 
 List **10 non-fiction books** you plan to read during the next year. Include the title and author of each book. Books in any language are allowed.
 
-1. Add book title and author here...
-2. Add book title and author here...
-3. Add book title and author here...
-4. Add book title and author here...
-5. Add book title and author here...
-6. Add book title and author here...
-7. Add book title and author here...
-8. Add book title and author here...
-9. Add book title and author here...
-10. Add book title and author here...
+1. The Web Application Hacker's Handbook by Dafydd Stuttard and Marcus Pinto
+2. Linux Basics for Hackers by OccupyTheWeb
+3. Practical Packet Analysis by Chris Sanders
+4. The Practice of Cloud System Administration by Thomas A. Limoncelli, Strata R. Chalup and Christina J. Hogan
+5. Site Reliability Engineering by Betsy Beyer, Chris Jones, Jennifer Petoff and Niall Richard Murphy
+6. Accelerate by Nicole Forsgren, Jez Humble and Gene Kim
+7. Terraform: Up and Running by Yevgeniy Brikman
+8. The DevOps Handbook by Gene Kim, Jez Humble, Patrick Debois and John Willis
+9. Atomic Habits by James Clear
+10. Deep Work by Cal Newport
 
 ---
 
@@ -150,16 +189,16 @@ Your list must include learning or skills, output or proof, health or energy, ti
 
 ### My Metrics
 
-* Add your answer here...
-* Add your answer here...
-* Add your answer here...
-* Add your answer here...
-* Add your answer here...
-* Add your answer here...
-* Add your answer here...
-* Add your answer here...
-* Add your answer here...
-* Add your answer here...
+* Hours spent learning AWS, Terraform, Docker, Kubernetes, Linux, networking and cybersecurity.
+* Number of technical concepts I can confidently explain and implement without following tutorials.
+* Number of completed personal projects and improvements to existing projects.
+* GitHub contributions, quality of repositories, documentation and practical demonstrations.
+* Certifications earned, internship applications, interviews and professional opportunities.
+* Sleep quality, physical activity, mental energy and general well-being.
+* Time spent on productive activities versus unplanned activities.
+* Number of distraction-free learning sessions completed each week.
+* Savings, income, expenses and money invested in personal development.
+* Books completed, communication skills, problem-solving ability and leadership growth.
 
 ---
 
@@ -172,29 +211,54 @@ Do a private brain dump in a notebook, notes app, or document. Include everythin
 **Did you create a brain dump?**
 
 ```text
-Yes / No
+No
 ```
 
 ### Step 2 — My Three-Month Routine and Focus Blocks
 
 #### My Weekly Routine
 
-Add your answer here...
+My weekly routine will revolve around balancing academics, technical learning, practical projects and personal development.
+
+**Monday – Friday**
+- Attend to academic responsibilities, lectures and assignments.
+- Spend dedicated time learning and practising technical concepts.
+- Review what I learned and document important lessons.
+
+**Saturday**
+- Focus on practical projects, infrastructure automation and hands-on experimentation.
+- Work on GitHub repositories and improve project documentation.
+- Review my weekly progress.
+
+**Sunday**
+- Revise academic and technical topics.
+- Read books and explore new ideas.
+- Plan the upcoming week and review unfinished tasks.
+- Take time to rest and recharge.
+
+I will prioritise consistency over trying to accomplish everything in one day.
 
 #### When Will I Complete My DMI Work? (Include Days and Time)
 
-Add your answer here...
+- Tuesday: 7:00 PM – 8:30 PM
+- Thursday: 7:00 PM – 8:30 PM
+- Saturday: 10:00 AM – 11:30 AM
+
+These sessions will be dedicated to completing DMI assignments, practising DevOps concepts and documenting my progress. I will adjust the schedule when academic responsibilities require it.
 
 #### How Many DMI Work Sessions Will I Complete Each Week?
 
-Add your answer here...
+3 dedicated sessions per week, with each session lasting approximately 90 minutes.
 
 #### My Distraction Rules
 
-* Add your answer here...
-* Add your answer here...
-* Add your answer here...
-* Add your answer here...
+1. **Anime:** I will treat watching anime as a reward after completing my daily priorities. I will avoid starting an episode during scheduled learning sessions.
+
+2. **Music:** I will avoid listening to music when it causes me to zone out or lose concentration. During technical work, I will either work in silence or use instrumental music when necessary.
+
+3. **YouTube Shorts:** I will avoid opening YouTube Shorts during study and work sessions. I will use YouTube primarily for intentional learning rather than endless scrolling.
+
+4. **Instagram Reels:** I will limit Instagram usage and avoid opening Reels whenever I have important tasks to complete. I will keep my phone away during focused sessions and use app restrictions when necessary.
 
 ---
 
@@ -202,15 +266,32 @@ Add your answer here...
 
 ### Biggest Insight I Got About Myself This Week
 
-Add your answer here...
+I realised that I have a strong interest in technology and enjoy exploring different technical concepts, especially cloud infrastructure, automation and DevOps. However, having an interest in something does not automatically translate into consistent progress.
+
+I also realised that I learn better through practical experimentation and building projects. My biggest opportunity for improvement is developing a structured routine that allows me to balance learning, academics and personal responsibilities without constantly getting distracted.
 
 ### My Biggest Weakness or Loop I Noticed
 
-Add your answer here...
+My biggest weakness is inconsistency caused by distractions and poor time management. I sometimes spend more time watching anime, listening to music without actually concentrating, or scrolling through YouTube Shorts and Instagram Reels than I originally intended.
+
+Another issue is trying to explore too many technologies and ideas at once. This sometimes makes it difficult to give enough attention to the skills I am currently developing.
+
+I need to become more intentional about how I spend my time and prioritise completing what I start.
 
 ### One System I Will Implement From This Week (Exact Habit and Time)
 
-Add your answer here...
+I will implement a daily 90-minute focused learning system.
+
+**Time:** 7:00 PM – 8:30 PM, Monday to Friday, subject to my academic timetable.
+
+During this period:
+- I will put my phone away and avoid social media.
+- I will focus on one technical topic at a time.
+- I will prioritise practical exercises over passive watching.
+- I will document what I learn and any challenges I encounter.
+- I will record my progress before ending each session.
+
+I will also review my weekly progress every Sunday to identify what I completed, what needs improvement and what I should focus on next.
 
 ### Proof of Work
 
