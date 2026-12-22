@@ -130,8 +130,8 @@ Week 00 → Internet & Networking Basics
 | Week | Topic | Status | Assignment | LinkedIn Post | Blog Post |
 |------|-------|--------|------------|---------------|-----------|
 | 00 | Internet & Networking Basics | ✅ Completed | ✅ Solved | [LinkedIn](https://www.linkedin.com/posts/taiwo-ogunrotimi-98326b302_im-sharing-my-progress-as-part-of-the-devops-ugcPost-7539055756105654274-zeDm/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAE1H7bMBLWtnpIT3yZSaRExIqSx-V2xcyL8) | — |
-| 01 | Success Mindset | 🔄 In Progress | ⏳ Pending | — | — |
-| 02 | Agentic AI with Claude Code | ⬜ Not Started | ⏳ Pending | — | — |
+| 01 | Success Mindset | ✅ Completed | ✅ Solved | — | — |
+| 02 | Agentic AI with Claude Code | 🔄 In Progress | ⏳ Pending | — | — |
 | 03 | Linux & Bash for DevOps | ⬜ Not Started | ⏳ Pending | — | — |
 | 04 | Git & GitHub | ⬜ Not Started | ⏳ Pending | — | — |
 | 05 | DevOps Lifecycle & Agile | ⬜ Not Started | ⏳ Pending | — | — |
